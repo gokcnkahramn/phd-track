@@ -17,9 +17,11 @@ from common import (
     SPORT_TERMS,
     ANALYTICS_TERMS,
     contains_any_term,
+    is_allowed_country,
     load_seen,
     save_seen,
     append_results,
+    record_organisation,
 )
 
 HEADERS = {
@@ -203,8 +205,11 @@ def main() -> None:
             continue
 
         for listing in results:
+            if not is_allowed_country(listing["country"]):
+                continue
             if not (is_relevant(listing) and is_phd(listing)):
                 continue
+            record_organisation(listing["organisation"], listing["country"], SOURCE_NAME, listing["title"])
             if listing["id"] in seen:
                 continue
             seen[listing["id"]] = {"title": listing["title"]}

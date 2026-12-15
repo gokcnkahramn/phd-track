@@ -32,7 +32,7 @@ jobs:
         run: |
           git config user.name "phd-track-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/ results/
+          git add data/ results/ ORGANISATIONS.md
           if git diff --cached --quiet; then
             echo "No changes to commit."
           else

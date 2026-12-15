@@ -1,12 +1,14 @@
 """Shared constants and helpers for the per-source scraper scripts."""
 import json
 import re
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 RESULTS_DIR = ROOT / "results"
+ORGANISATIONS_PATH = DATA_DIR / "organisations.json"
+ORGANISATIONS_REPORT_PATH = ROOT / "ORGANISATIONS.md"
 
 RESULTS_RETENTION_DAYS = 7
 
@@ -44,6 +46,35 @@ ANALYTICS_TERMS = [
     "tabular",
     "expected goals",
 ]
+
+
+# Only these countries are in scope (user's own mobility constraint — everywhere
+# else, including the Nordics and Belgium, is excluded even if a listing is a
+# strong topical match).
+ALLOWED_COUNTRIES = {
+    "netherlands",
+    "spain",
+    "portugal",
+    "united kingdom",
+    "uk",
+    "great britain",
+    "england",
+    "scotland",
+    "wales",
+    "northern ireland",
+    "france",
+    "italy",
+    "belgium",
+    "ireland",
+}
+
+
+def is_allowed_country(country: str) -> bool:
+    """True if `country` names one of the in-scope countries, or is blank (no
+    country info to filter on, e.g. a UK-only source that doesn't label it)."""
+    if not country:
+        return True
+    return country.strip().lower() in ALLOWED_COUNTRIES
 
 
 def contains_any_term(haystack: str, terms: list[str]) -> bool:
@@ -112,6 +143,78 @@ def fetch_rendered_html(url: str, wait_ms: int = 2500, timeout_ms: int = 30000) 
             return page.content()
         finally:
             browser.close()
+
+
+def _normalise_org_name(name: str) -> str:
+    return re.sub(r"\s+", " ", name or "").strip()
+
+
+def record_organisation(name: str, country: str, source: str, example_title: str) -> None:
+    """Log an organisation behind a matched listing into data/organisations.json.
+    This is the "discovery" mechanism: instead of hand-researching which schools
+    are active in sports-analytics PhD recruiting, every real match found by any
+    scraper accumulates here over time, building an evidence-based list on its
+    own — see ORGANISATIONS.md (written by write_organisations_report)."""
+    name = _normalise_org_name(name)
+    if not name:
+        return
+
+    DATA_DIR.mkdir(parents=True, exist_ok=True)
+    data = {}
+    if ORGANISATIONS_PATH.exists():
+        data = json.loads(ORGANISATIONS_PATH.read_text(encoding="utf-8"))
+
+    now = datetime.now(timezone.utc).isoformat()
+    entry = data.get(name, {
+        "country": country or "",
+        "sources": [],
+        "example_titles": [],
+        "first_seen": now,
+    })
+    if source not in entry["sources"]:
+        entry["sources"].append(source)
+    if country and not entry.get("country"):
+        entry["country"] = country
+    if example_title and example_title not in entry["example_titles"]:
+        entry["example_titles"] = (entry["example_titles"] + [example_title])[-3:]
+    entry["last_seen"] = now
+    data[name] = entry
+
+    ORGANISATIONS_PATH.write_text(json.dumps(data, indent=2, ensure_ascii=False, sort_keys=True), encoding="utf-8")
+
+
+def write_organisations_report() -> None:
+    """Regenerate ORGANISATIONS.md from data/organisations.json: every
+    organisation any scraper has ever matched, grouped by country."""
+    if not ORGANISATIONS_PATH.exists():
+        return
+    data = json.loads(ORGANISATIONS_PATH.read_text(encoding="utf-8"))
+
+    by_country: dict[str, list[tuple[str, dict]]] = {}
+    for name, entry in data.items():
+        country = entry.get("country") or "Bilinmeyen / belirtilmemiş"
+        by_country.setdefault(country, []).append((name, entry))
+
+    lines = [
+        "# Keşfedilen kurumlar",
+        "",
+        "Bu dosya elle araştırılmadı — `scripts/common.record_organisation` ile her",
+        "scraper'ın bulduğu gerçek eşleşmelerden otomatik üretiliyor. Bir kurum burada",
+        "görünüyorsa, en az bir kaynakta gerçekten spor + PhD eşleşmesi vermiş demektir.",
+        "",
+    ]
+    for country in sorted(by_country):
+        lines.append(f"## {country.title()}")
+        lines.append("")
+        for name, entry in sorted(by_country[country]):
+            sources = ", ".join(entry.get("sources", []))
+            first_seen = entry.get("first_seen", "")[:10]
+            lines.append(f"- **{name}** — kaynak: {sources} (ilk görülme: {first_seen})")
+            for title in entry.get("example_titles", []):
+                lines.append(f"  - {title}")
+        lines.append("")
+
+    ORGANISATIONS_REPORT_PATH.write_text("\n".join(lines), encoding="utf-8")
 
 
 def prune_old_results() -> None:

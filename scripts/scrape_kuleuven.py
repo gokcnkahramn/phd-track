@@ -17,6 +17,7 @@ from common import (
     load_seen,
     save_seen,
     append_results,
+    record_organisation,
 )
 
 LIST_URL = "https://www.kuleuven.be/personeel/jobsite/jobs/phd?lang=en"
@@ -77,6 +78,7 @@ def main() -> None:
     for listing in results:
         if not is_relevant(listing):
             continue
+        record_organisation(listing["organisation"], "Belgium", SOURCE_NAME, listing["title"])
         if listing["id"] in seen:
             continue
         seen[listing["id"]] = {"title": listing["title"]}

@@ -2,17 +2,16 @@
 GitHub Actions workflow and for manual local runs."""
 import runpy
 
-from common import prune_old_results
+from common import prune_old_results, write_organisations_report
 
 SCRIPTS = [
     "scrape_euraxess",
     "scrape_jobsacuk",
-    "scrape_jyu",
-    "scrape_aau",
     "scrape_tue",
-    "scrape_utu",
-    "scrape_kuleuven",
     "scrape_academictransfer",
+    "scrape_kuleuven",
+    "scrape_euromov",
+    "scrape_rug",
 ]
 
 
@@ -21,6 +20,7 @@ def main() -> None:
     for module in SCRIPTS:
         print(f"--- {module} ---")
         runpy.run_module(module, run_name="__main__")
+    write_organisations_report()
 
 
 if __name__ == "__main__":

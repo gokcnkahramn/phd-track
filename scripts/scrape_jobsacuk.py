@@ -20,6 +20,7 @@ from common import (
     load_seen,
     save_seen,
     append_results,
+    record_organisation,
 )
 
 HEADERS = {
@@ -130,6 +131,10 @@ def is_relevant(listing: dict) -> bool:
     return is_phd and has_sport
 
 
+def guess_country(location: str) -> str:
+    return "Ireland" if "ireland" in location.lower() else "United Kingdom"
+
+
 def main() -> None:
     seen = load_seen(SOURCE_NAME)
     new_listings = []
@@ -144,6 +149,9 @@ def main() -> None:
         for listing in results:
             if not is_relevant(listing):
                 continue
+            record_organisation(
+                listing["organisation"], guess_country(listing["location"]), SOURCE_NAME, listing["title"]
+            )
             if listing["id"] in seen:
                 continue
             seen[listing["id"]] = {"title": listing["title"]}

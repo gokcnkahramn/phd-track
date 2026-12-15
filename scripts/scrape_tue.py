@@ -13,6 +13,7 @@ from common import (
     load_seen,
     save_seen,
     append_results,
+    record_organisation,
 )
 
 # filters=1118 is TU/e's "PhD" field-of-expertise facet.
@@ -67,6 +68,7 @@ def main() -> None:
     for listing in results:
         if not is_relevant(listing):
             continue
+        record_organisation(listing["organisation"], "Netherlands", SOURCE_NAME, listing["title"])
         if listing["id"] in seen:
             continue
         seen[listing["id"]] = {"title": listing["title"]}

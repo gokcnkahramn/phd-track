@@ -1,0 +1,37 @@
+{
+  "EuroMov Digital Health in Motion (Université de Montpellier)": {
+    "country": "France",
+    "example_titles": [
+      "Monitoring and predicting the fatigue state in elite soccer players (Suivi et prédiction de la fatigue chez des footballeurs élites)",
+      "Dynamique des motivations d’approche et d’évitement en sport : essai d’une modélisation par systèmes multi-agents."
+    ],
+    "first_seen": "2026-12-15T12:22:20.696800+00:00",
+    "last_seen": "2026-12-15T12:22:20.696800+00:00",
+    "sources": [
+      "euromov"
+    ]
+  },
+  "Manchester Metropolitan University": {
+    "country": "United Kingdom",
+    "example_titles": [
+      "PhD Studentship - (Re)claiming and (Re)shaping Place: The Economics and Geography of Women’s Football Stadiums",
+      "PhD Studentship: Operationalising Artificial Intelligence in Elite Sport Organisations: Readiness, Governance and Integration Pathways"
+    ],
+    "first_seen": "2026-12-15T12:21:25.988867+00:00",
+    "last_seen": "2026-12-15T12:21:39.079260+00:00",
+    "sources": [
+      "jobs.ac.uk"
+    ]
+  },
+  "The University of Manchester": {
+    "country": "United Kingdom",
+    "example_titles": [
+      "PhD Studentship - Engineering the Future of Women's Football: Data-Driven Development of Bespoke Performance Apparel for Female Athletes"
+    ],
+    "first_seen": "2026-12-15T12:21:39.073105+00:00",
+    "last_seen": "2026-12-15T12:21:39.073105+00:00",
+    "sources": [
+      "jobs.ac.uk"
+    ]
+  }
+}

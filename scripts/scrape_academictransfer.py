@@ -15,6 +15,7 @@ from common import (
     load_seen,
     save_seen,
     append_results,
+    record_organisation,
 )
 
 SOURCE_NAME = "academictransfer"
@@ -77,6 +78,8 @@ def main() -> None:
         for listing in results:
             if not is_relevant(listing):
                 continue
+            if listing["organisation"]:
+                record_organisation(listing["organisation"], "Netherlands", SOURCE_NAME, listing["title"])
             if listing["id"] in seen:
                 continue
             seen[listing["id"]] = {"title": listing["title"]}
