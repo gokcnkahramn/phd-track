@@ -52,3 +52,59 @@ Otomatik tarama dışında, manuel bulunan ve değerlendirilen fırsatlar.
   event-data analitiği güçlü yanlarıyla zayıf örtüşüyor. Yedek seçenek olarak
   değerlendirilebilir, öncelikli değil.
 - **Durum:** Değerlendirildi, düşük öncelik — şimdilik mail atılmadı.
+
+## Northumbria University (manuel bulundu)
+
+- **Proje:** Giyilebilir teknoloji ile koşu ekonomisi ve yorgunluk direnci
+- **Danışman:** Dr C Buckley
+- **Referans:** RDF27/HW/SER/BUCKLEY
+- **Son başvuru:** 21 Ocak 2027
+- **Link:** https://www.northumbria.ac.uk/research/postgraduate-research-degrees/research-degrees/
+  (genel araştırma dereceleri sayfası — bu proje için doğrudan ilan linki değil,
+  üniversitenin FindAPhD üzerinden arama yapmayı önerdiği bir yönlendirme
+  sayfası; projenin kendi ilan sayfası FindAPhD'de aranmalı)
+- **Genel başvuru bilgisi** (how-to-apply sayfasından, projeye özel değil):
+  - Giriş dönemleri: Ekim (son başvuru 1 Temmuz, Business and Law Fakültesi
+    için 1 Haziran) veya Mart (son başvuru 1 Aralık). Burslu ilanların kendi
+    ayrı deadline'ı olabilir — ilan metninde belirtiliyor.
+  - Başvuru: online form + evrak + (native olmayanlar için) İngilizce kanıtı
+    (IELTS 6.5 genel, her bantta min 6.0) + 1000 kelimelik araştırma önerisi
+    (önceden tanımlanmış proje için bile gerekli).
+  - Giriş şartı: genelde 2:1 lisans derecesi veya dengi, ya da 2:2 + ilgili
+    yüksek lisans.
+  - Mülakat genelde gerekli; vize sponsorluğu gereken durumlarda kabul buna
+    bağlı.
+  - Uluslararası öğrenciler için ek bir kısıtlama belirtilmemiş (IELTS şartı
+    dışında); Fees and Funding sayfası henüz incelenmedi.
+- **Uyum değerlendirmesi:** Giyilebilir sensör verisiyle performans/yorgunluk
+  modellemesi — kullanıcının veri analitiği profiliyle örtüşme potansiyeli var,
+  proje detayı (FindAPhD'de, bot korumalı olduğu için otomatik çekilemedi)
+  henüz incelenmedi.
+- **Durum:** Değerlendirme bekliyor, mail atılmadı. Proje detayını görmek için
+  FindAPhD sayfası elle kopyalanıp paylaşılmalı.
+
+## University of Leeds — Yorkshire Bioscience DTP (manuel bulundu)
+
+- **Proje:** Yorgunluk dinamikleri ve egzersiz intoleransı
+- **Danışman:** Dr A.P. Benson
+- **Son başvuru:** 6 Ocak 2027
+- **Link:** https://www.findaphd.com/phds/project/integrative-mechanisms-of-fatigue-dynamics-and-exercise-intolerance/?p200947
+  (findaphd.com bot korumalı olduğu için sayfa içeriği otomatik çekilemedi —
+  detay için sayfa elle kopyalanıp paylaşılmalı)
+- **Uyum değerlendirmesi:** Henüz detaylı incelenmedi.
+- **Durum:** Değerlendirme bekliyor, mail atılmadı.
+
+## Bangor University (manuel bulundu)
+
+- **Proje:** Termoregülasyon ve ısı adaptasyonu — "Keeping Cool During
+  Menopause: Thermoregulation, Heat Adaptation and Women's Health"
+- **Danışman:** Dr Sam Oliver
+- **Son başvuru:** 11 Ocak 2027
+- **Link:** https://www.findaphd.com/phds/project/keeping-cool-during-menopause-thermoregulation-heat-adaptation-and-women-s-health/?p203216
+  (findaphd.com bot korumalı olduğu için sayfa içeriği otomatik çekilemedi —
+  detay için sayfa elle kopyalanıp paylaşılmalı)
+- **Uyum değerlendirmesi:** Konu doğrudan menopoz/kadın sağlığı odaklı;
+  kullanıcının heat-stress/çevresel performans ilgisiyle metodolojik
+  (termoregülasyon) örtüşme olabilir ama hedef popülasyon farklı — detaylı
+  incelenmedi.
+- **Durum:** Değerlendirme bekliyor, mail atılmadı.

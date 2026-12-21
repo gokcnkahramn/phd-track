@@ -12,6 +12,7 @@ SCRIPTS = [
     "scrape_kuleuven",
     "scrape_euromov",
     "scrape_rug",
+    "scrape_ugent",
 ]
 
 
