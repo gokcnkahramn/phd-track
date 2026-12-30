@@ -38,3 +38,28 @@ buradan çıkarılıp `tracked-leads.md`'ye taşınmalı.
   - https://www.cardiffmet.ac.uk (Doctoral College / vacancies sayfası)
   - hiring.brentfordfc.com
 - **Durum:** Henüz ilan yok. **Ocak-Şubat 2027'de kontrol edilmeli.**
+
+## Università degli Studi di Roma "Foro Italico" — PhD in Human Movement and Sport Sciences
+
+- **Kurum:** İtalya'nın spor bilimleri alanındaki başlıca/amiral üniversitesi
+  (Roma). Doktora programı yılda bir kez, tek bir genel "bando" (çağrı) ile
+  tüm araştırma hatlarını birlikte alıyor — İngiltere'deki gibi proje bazlı
+  ayrı ayrı ilan yok.
+- **İlgili araştırma hattı (42. döngü, 2026-2027 bandosunda bulundu):**
+  **"AI for athlete training and performance analytics: challenges, solutions
+  and practical applications"** — "SF4Sport: AI Transformation in Sports"
+  projesi kapsamında. Konu uyumu çok güçlü (AI/analytics + spor performansı,
+  tam kullanıcının profiline uygun). İletişim: Edmond Kola
+  (edmond.kola@uniroma4.it).
+- **Geçmiş döngü deseni:** 42. döngü bandosu 18 Haziran 2026'da yayınlandı,
+  başvuru deadline'ı 24 Ağustos 2026 (şu an geçmiş), mülakat Eylül 2026,
+  kayıt deadline'ı 1 Kasım 2026.
+- **Yapısal not:** Bu kurum için otomatik bir "scraper" pratik değil — bando
+  PDF olarak yayınlanıyor, sabit bir listeleme sayfası/URL'si yok, WordPress
+  REST API'si de kapalı. Yılda bir kez (tahminen Haziran 2027 civarı) resmi
+  sayfadan (uniroma4.it/index.php/research/phds) elle kontrol edilmeli —
+  43. döngünün bandosunda "SF4Sport" veya benzer AI/analytics hattı var mı
+  bakılmalı.
+- **İzleme linki:** https://www.uniroma4.it/index.php/research/phds/?lang=en
+- **Durum:** 42. döngü deadline'ı geçti. **Haziran 2027'de 43. döngü bandosu
+  yayınlanınca tekrar kontrol edilmeli.**
