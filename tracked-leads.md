@@ -2,21 +2,32 @@
 
 Otomatik tarama dışında, manuel bulunan ve değerlendirilen fırsatlar.
 
-## Güncel uyum skorları (10 üzerinden) — belge/süreç netleştikten sonra
+## Nihai 5 okul — uyum skorları (10 üzerinden)
 
-| Okul | Skor | Gerekçe |
-|---|---|---|
-| **Newcastle (Finke) 🆕** | **8-9/10** | Dynamic Bayesian stats + fatigue modelleme (endurance sports) — computational stats profiline en yakın proje; yazılı matematik testi yok. Son başvuru 31 Ocak. |
-| **Northumbria (Buckley)** | **8/10** | En net metodolojik örtüşme (PosePress yorgunluk indeksi deneyimi); süreç orta ağırlıkta (1000 kelime araştırma önerisi). |
-| **Bath/SAMBa** | **7/10** | Heat-stress/risk-modelleme deneyimi güçlü örtüşüyor; zayıf halka hâlâ yazılı matematik örneği + en ağır belge yükü. |
-| **Bangor** | **5/10** | Metodoloji (termoregülasyon) güçlü ama konu (menopoz/kadın sağlığı) popülasyon olarak uzak; belge yükü orta. |
-| **Leeds (YBDTP)** | **4/10** | Biyomedikal/fizyoloji ağırlıklı proje, CS/ML profiliyle zayıf örtüşüyor; AMA başvuru süreci neredeyse bedavaya geliyor (belge yok, sadece form) — düşük maliyetle denenebilir. Uluslararası kontenjan da çok rekabetçi (yer başına 100+ başvuru) — gerçekçi beklenti düşük tutulmalı.
-| **Manchester Met** | **2/10** | Nitel/örgütsel araştırma zaten zayıf örtüşüyordu; üstüne IELTS'in 7.0 olma ihtimali (sizin skorunuz 6.5) riski eklendi. IELTS teyit edilmeden zaman harcamaya değmeyebilir. |
+Newcastle (yeni bulunan, bonus aday) ve Manchester Met — Women's Football
+(finansman sadece UK öğrencilerine açık olduğu için uygun değil) listeden
+çıkarıldı. Takip edilen kesin liste bu 5 okul:
+
+| Okul | IELTS şartı | Son başvuru | Skor | Gerekçe |
+|---|---|---|---|---|
+| **Northumbria (Buckley)** | 6.5 genel (min 6.0) | 21 Ocak 2027 | **8/10** | En net metodolojik örtüşme (PosePress yorgunluk indeksi deneyimi); süreç orta ağırlıkta (1000 kelime araştırma önerisi). IELTS şartı rahatlıkla karşılanıyor. |
+| **Bath/SAMBa** | 6.5 genel (min 6.0) | Rolling | **7/10** | Heat-stress/risk-modelleme deneyimi güçlü örtüşüyor; zayıf halka hâlâ yazılı matematik örneği + en ağır belge yükü. IELTS şartı rahatlıkla karşılanıyor. |
+| **Bangor** | 6.5 genel (min 6.0) | 11 Ocak 2027 | **5/10** | Metodoloji (termoregülasyon) güçlü ama konu (menopoz/kadın sağlığı) popülasyon olarak uzak; belge yükü orta. IELTS şartı rahatlıkla karşılanıyor. |
+| **Leeds (YBDTP)** | 6.0 genel (min 5.5) | 6 Ocak 2027 | **4/10** | Biyomedikal/fizyoloji ağırlıklı proje, CS/ML profiliyle zayıf örtüşüyor; AMA başvuru süreci neredeyse bedavaya geliyor (belge yok, sadece form) — düşük maliyetle denenebilir. Uluslararası kontenjan da çok rekabetçi (yer başına 100+ başvuru) — gerçekçi beklenti düşük tutulmalı. IELTS şartı rahatlıkla karşılanıyor. |
+| **Manchester Met** | 7.0 genel, **R/W 7.0** | 2 Şubat 2027 | **2/10** | Nitel/örgütsel araştırma zaten zayıf örtüşüyordu. **IELTS genel şartı (7.0) artık karşılanıyor** (sonuç: 7.0 genel) ama Reading/Writing'de ayrı ayrı 7.0 isteniyor — hangi bandınızın 6.0 (minimumunuz) olduğu netleşmeden Reading/Writing 7.0 şartının karşılanıp karşılanmadığı kesinleşmiyor. Zayıf konu uyumu + bu belirsizlik nedeniyle hâlâ düşük öncelik. |
+
+**IELTS güncel durum:** Sonuç geldi — **7.0 genel, min 6.0 (bant bazında)**.
+Northumbria, Bath ve Bangor'un 6.5 genel/min 6.0 şartını, Leeds'in 6.0 genel/
+min 5.5 şartını rahatlıkla karşılıyorsunuz — bu 4 okul için IELTS artık risk
+değil. Tek açık soru Manchester Met: genel 7.0 şartını karşılıyorsunuz ama
+Reading/Writing'de ayrı ayrı 7.0 isteniyor; 6.0 aldığınız bant Reading veya
+Writing ise bu şart karşılanmıyor olabilir — hangi beceride 6.0 aldığınızı
+kontrol edip MMU'ya (pgradmissions@mmu.ac.uk) netleştirmek gerekiyor.
 
 ## Başvuru takvimi (1–3 Ocak 2027)
 
-**1 Ocak (Perşembe) — IELTS sonucu + en hafif başvuru**
-- [ ] Sabah: IELTS sonucunu kontrol et. 6.5/min 6 ise devam; düşükse Manchester Met'i bugünden listeden çıkar.
+**1 Ocak (Perşembe) — en hafif başvuru**
+- [x] IELTS sonucu geldi: 7.0 genel, min 6.0 — Northumbria/Bath/Bangor/Leeds için fazlasıyla yeterli. Manchester Met'in Reading/Writing 7.0 şartı için hangi bandın 6.0 olduğunu kontrol et, gerekirse MMU'ya sor.
 - [ ] **Leeds EOI formunu doldur ve gönder** (öncelik bu — hem deadline'ı en yakın (6 Ocak) hem belge gerektirmiyor, 1-2 saatte bitebilir):
   - Araştırma deneyimi özeti (max 2500 karakter) — SkillCorner/PosePress, EGU, UNCW projelerini özetle.
   - 1. tercih: proje adı (Integrative mechanisms of fatigue dynamics and exercise intolerance), danışman (Dr A.P. Benson), üniversite (Leeds).
@@ -32,59 +43,13 @@ Otomatik tarama dışında, manuel bulunan ve değerlendirilen fırsatlar.
 **3 Ocak (Cumartesi) — gönderimler**
 - [ ] **Bath/SAMBa'yı gönder** (matematik örneği bitmemişse bugün bitir, Doctoral College portalından yükle).
 - [ ] **Bangor'u gönder** (referans mektubu gelmemişse "pending" olarak not düşüp portalın izin verdiği şekilde ilerle, ya da üniversitenin referansla direkt iletişime geçmesine izin ver — Bangor'un kendi kuralı bu).
-- [ ] IELTS yeterliyse **Manchester Met'i gönder**: Doctoral Project Applicant Form'u doldur, CV + cover letter'ı hazır belgelerden uyarlayıp pgradmissions@mmu.ac.uk'a gönder.
+- [ ] Manchester Met'in Reading/Writing 7.0 IELTS şartını karşıladığından emin olduktan sonra (veya MMU'dan onay aldıktan sonra) **Manchester Met'i gönder**: Doctoral Project Applicant Form'u doldur, CV + cover letter'ı hazır belgelerden uyarlayıp pgradmissions@mmu.ac.uk'a gönder.
 - [ ] Northumbria'yı bu noktada bitirmiş olman gerekmiyor — 21 Ocak'a kadar vaktin var, 3 Ocak sonrası tamamla.
 
 **3 Ocak sonrası (tampon, 4–21 Ocak)**
 - [ ] Northumbria'yı bitir ve gönder.
 - [ ] Leeds'ten mülakat daveti gelirse (Şubat 2027), o zaman gerçek referans mektuplarını ve muhtemelen CV/transkript iste.
 - [ ] Bangor/Bath'tan eksik referans varsa takip et.
-
-## Newcastle University — Dynamic Statistical Modelling of Endurance Sports (WebSearch ile bulundu, 🆕 GÜÇLÜ ADAY)
-
-- **Proje:** Maraton/bisiklet/kürek gibi dayanıklılık sporlarında dinamik
-  Bayesian istatistiksel modeller ile performans/yorulma tahmini; sequential
-  Monte Carlo yöntemleriyle aktivite sırasında (pace, nabız, elevasyon verisi
-  geldikçe) tahminleri güncelleme, belirsizlik kantifikasyonu.
-- **Danışman:** Dr Axel Finke, School of Mathematics, Statistics and Physics
-- **Link:** https://www.jobs.ac.uk/job/DTZ622/phd-studentship-in-statistics-dynamic-statistical-modelling-of-endurance-sports
-- **Referans kodu:** MSP2703
-- **Son başvuru:** 31 Ocak 2027, başlangıç 20 Eylül 2027, süre 3.5 yıl
-- **Finansman:** UK rate tam karşılanıyor + £21.805/yıl burs. **Uluslararası
-  öğrenciler başvurabilir ama home/international ücret farkını kendileri
-  karşılamak zorunda** (farkı karşılayabileceklerini kanıtlamaları isteniyor)
-  — tam bedava değil, ek bütçe gerekiyor. ATAS clearance sertifikası da
-  gerekebilir (STEM vize şartı, ekstra adım ama standart).
-- **IELTS:** 6.5 genel, min 6.0 her bant — resmi ilan metninden teyitli.
-- **Başvuru:** Newcastle "Apply to Newcastle" portalı, programme code 8080F,
-  "PhD Mathematics (full time)" seç, Personal Statement yaz (zorunlu alan),
-  Studentship/Partnership Reference'a MSP2703 yaz, research proposal kısmında
-  "Write Proposal" seçip sadece proje başlığını yaz — **ayrı proposal
-  yüklemeye gerek yok.**
-- **Uyum değerlendirmesi: ÇOK GÜÇLÜ (8-9/10)** — tam olarak kullanıcının güçlü
-  yanı: computational statistics, Bayesian/bootstrap deneyimi (BCa bootstrap,
-  HKSJ meta-analysis SkillCorner projesinde), time-series, fatigue modelleme
-  (PosePress). Bath/SAMBa'dan farkı: yazılı matematik testi yok, computational
-  stats ağırlıklı (daha "applied", kullanıcının profiline daha yakın).
-- **Durum:** Yeni bulundu, değerlendirme aşamasında, mail atılmadı.
-
-## Manchester Metropolitan University — Women's Football Decision Making (WebSearch ile bulundu, ❌ UYGUN DEĞİL)
-
-- **Proje:** "Enhancing In-Game Decision Making in Women's Football: A
-  Critical Moments Approach" — The FA ile birlikte geliştirilmiş, video-bazlı
-  kodlama çerçevesi + event data + mixed methods (saha analisti/oyuncu
-  görüşleri dahil).
-- **Danışman:** Prof Allistair McRobert (a.mcrobert@mmu.ac.uk)
-- **Link:** https://www.jobs.ac.uk/job/DTU859/enhancing-in-game-decision-making-in-womens-football-a-critical-moments-approach
-- **Son başvuru:** 3 Ocak 2027 (çok yakın), başlangıç Nisan 2027
-- **⚠️ Finansman: SADECE UK öğrencileri** — jobs.ac.uk ilanı açıkça "Funding
-  for: UK Students" diye etiketlemiş, uluslararası öğrenci için fon/seçenek
-  belirtilmemiş (Newcastle'daki gibi bir "farkı kendin öde" seçeneği de yok).
-  Konu uyumu iyi olsa da (football event data + performans analizi) bu
-  finansman kısıtı yüzünden **muhtemelen başvurulamaz.**
-- **Durum:** Değerlendirildi — finansman engeli nedeniyle düşük öncelik/pas
-  geçilebilir, yine de mail ile "uluslararası öğrenci için seçenek var mı"
-  diye sorulabilir ama deadline çok yakın (3 Ocak) olduğu için pratik değil.
 
 ## University of Bath — SAMBa CDT (findaphd.com üzerinden bulundu)
 
@@ -146,18 +111,20 @@ Otomatik tarama dışında, manuel bulunan ve değerlendirilen fırsatlar.
   kabul edilebilir" bilgisi resmi sayfadan teyit edilemedi (MMU ana sitesi
   Cloudflare koruması nedeniyle hem düz `requests` hem WebSearch ile 403/"Just
   a moment" döndürüyor) — mail ile netleştirilmeli.
-- **⚠️ IELTS — ÖNEMLİ UYARI (WebSearch ile bulundu, mmu.ac.uk'un kendi
+- **⚠️ IELTS — GÜNCEL DURUM (WebSearch ile bulundu, mmu.ac.uk'un kendi
   "english-language-requirements" sayfasının arama motoru özetinden):**
   MMU'nun Business School PhD/MRes çizgisi (bu proje "PhD in Operations &
   Technology" — Faculty of Business and Law altında) **IELTS 7.0 genel, Reading
-  ve Writing'de 7.0, Listening/Speaking'de 6.0** istiyor gibi görünüyor — daha
-  önce varsayılan 6.5 YANLIŞ olabilir. Kullanıcının elindeki skor IELTS
-  Academic 6.5 genel (bant detayı CV'de yok) — bu şart doğruysa **6.5 yeterli
-  olmayabilir**, özellikle Reading/Writing 7.0 istendiği için.
+  ve Writing'de 7.0, Listening/Speaking'de 6.0** istiyor gibi görünüyor.
+  Kullanıcının gerçek IELTS sonucu geldi: **7.0 genel, min 6.0 (bant bazında)**
+  — genel şart (7.0) artık karşılanıyor, ama Reading/Writing'de ayrı ayrı 7.0
+  isteniyorsa ve 6.0 aldığınız bant Reading veya Writing ise bu alt-şart hâlâ
+  karşılanmıyor olabilir. Hangi beceride 6.0 aldığınız netleşmeden risk tam
+  kapanmış sayılmamalı.
   - Bu sayfa Cloudflare arkasında olduğu için ham HTML doğrulanamadı, sadece
     arama motorunun sayfa özetinden alındı — **kesinleşmeden başvurmadan önce
-    MMU admissions'a (pgradmissions@mmu.ac.uk) bu PhD'nin tam IELTS şartını
-    sormak şart.**
+    MMU admissions'a (pgradmissions@mmu.ac.uk) bu PhD'nin tam IELTS şartını ve
+    sizin bant sonuçlarınızın yeterli olup olmadığını sormak şart.**
 - **Uyum değerlendirmesi:** Zayıf — proje nitel/örgütsel araştırma ağırlıklı
   ("Tier 3: management/governance" kategorisi), kullanıcının ML/istatistik/
   event-data analitiği güçlü yanlarıyla zayıf örtüşüyor. Yedek seçenek olarak
@@ -260,8 +227,9 @@ Otomatik tarama dışında, manuel bulunan ve değerlendirilen fırsatlar.
   "6.5 (6.0)" satırı içeriyor ama hangisinin PhD/MSc/MRes seviyesine ait
   olduğu net değil. Üçüncü taraf kaynaklar (PhDPortal, Bangor'un kendi MRes
   sayfası) 6.5 genel/min 6.0'ı işaret ediyor — bu muhtemel ama kesin değil.
-  Kullanıcının 6.5'i her iki ihtimalde de yeterli görünüyor; yine de
-  kesinleştirmek için admissions'a sorulmalı.
+  Kullanıcının gerçek sonucu **7.0 genel, min 6.0** her iki ihtimalde de
+  (6.0/5.5 veya 6.5/6.0) rahatlıkla yeterli — IELTS artık risk değil, sadece
+  teyit için admissions'a sorulabilir.
 - **Uyum değerlendirmesi:** Konu doğrudan menopoz/kadın sağlığı odaklı;
   kullanıcının heat-stress/çevresel performans ilgisiyle metodolojik
   (termoregülasyon) örtüşme olabilir ama hedef popülasyon farklı — detaylı
