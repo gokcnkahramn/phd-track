@@ -96,8 +96,10 @@ atılmış oluyor.
 - Yeni ilanlar bulunduğu gün `results/YYYY-MM-DD.md` dosyasına (tüm kaynaklar
   aynı dosyaya) yazılır. Sadece son 7 günün dosyası tutulur, daha eskiler
   otomatik silinir.
-- `.github/workflows/daily-scan.yml` bunu her gün 07:00 UTC'de otomatik
-  çalıştırıp (Playwright + Chromium kurulumu dahil) sonuçları repoya commit'ler.
+- `.github/workflows/daily-scan.yml` artık otomatik/günlük çalışmıyor —
+  **sadece elle tetikleniyor** (GitHub'da Actions sekmesi → "Daily PhD
+  listing scan" → "Run workflow"). Tetiklendiğinde Playwright + Chromium
+  kurulumu dahil tüm taramayı yapıp sonuçları repoya commit'liyor.
 
 ### Kurum keşfi (`ORGANISATIONS.md`)
 
