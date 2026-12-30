@@ -13,6 +13,7 @@ SCRIPTS = [
     "scrape_euromov",
     "scrape_rug",
     "scrape_ugent",
+    "scrape_google_alerts",
 ]
 
 

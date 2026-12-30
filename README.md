@@ -11,7 +11,17 @@ kaynaklarda (euraxess) bu listeye göre filtrelenir. Tek-ülkeli kaynaklar
 (jobs.ac.uk, TU Eindhoven, KU Leuven, AcademicTransfer) zaten kapsam ülkesine
 özgü.
 
-## Kaynaklar (8 aktif)
+## Kaynaklar (iki akış, tek pipeline — `scripts/run_all.py`)
+
+Tarama iki farklı mekanizmayı birleştirir, ama ikisi de aynı `run_all.py`
+çağrısıyla, aynı `seen`/`results`/`organisations.json` altyapısını kullanarak
+çalışır — ayrı ayrı çalıştırmaya gerek yok.
+
+### 1) Kurum bazlı scraper'lar (8 aktif) — belirli site/ülkelere özgü
+
+Bu scraper'lar her biri **tek bir siteye** bakar; dolayısıyla kapsamları o
+sitenin kapsadığı kurum/ülkelerle sınırlı. Hiçbiri "genel, ülke ülke arama"
+yapmaz — bu sınırlamayı aşağıdaki Google Alerts akışı karşılıyor.
 
 | Kaynak                                         | Script                         | Yöntem                                    |
 | ---------------------------------------------- | ------------------------------ | ------------------------------------------ |
@@ -34,6 +44,38 @@ Not: Exeter, Loughborough, Sheffield Hallam, Heriot-Watt ve Cardiff
 Metropolitan üniversitelerinin ilanları doğrudan jobs.ac.uk'ta çıktığı
 doğrulandı (her biri için `keywords=<üniversite adı>` araması gerçek sonuç
 döndürdü) — bu yüzden ayrı bir scraper yazılmadı, jobs.ac.uk zaten kapsıyor.
+
+### 2) Google Alerts akışı (1 aktif) — genel/ülke ülke arama
+
+| Kaynak                       | Script                       | Yöntem                                  |
+| ----------------------------- | ----------------------------- | ---------------------------------------- |
+| google.com/alerts (RSS feed) | `scrape_google_alerts.py`   | düz HTTP, Atom XML parse                |
+
+Kurum bazlı scraper'ların açığı: her biri tek bir siteyi kapsıyor, "bu
+ülkelerdeki tüm üniversiteler" diye aranabilecek merkezi bir kaynak yok.
+Bunun çözümü [Google Alerts](https://www.google.com/alerts)'i e-posta yerine
+**RSS feed** olarak teslim ettirip o feed'i taramak — Google tüm web'i
+(üniversite siteleri, iş ilanı toplayıcıları, haberler) otomatik tarıyor,
+böylece tek bir mekanizmayla hiçbir ülkeye özgü olmayan, geniş bir ağ
+atılmış oluyor.
+
+- **Kurulum (tek seferlik, elle):** google.com/alerts'te bir arama sorgusu
+  oluştur (örn. `"sports analytics" PhD`), "Show options" → **Deliver to:
+  RSS feed** seç, kaydet, feed ikonunun linkini kopyala
+  (`https://www.google.com/alerts/feeds/<id>/<feed-id>` formatında). Şu an
+  4 alert tanımlı: `"sports analytics" PhD`, `"football analytics" PhD`,
+  `"sports data science" PhD OR doctorate OR doctoral`, `"performance
+  analysis" football PhD`. Feed URL'leri `scrape_google_alerts.py`'deki
+  `FEED_URLS` listesinde.
+- **Filtreleme:** Alert'in kendi eşleştirmesi gevşek olabileceği için script
+  başlık+özette `PHD_TERMS` ve `SPORT_TERMS`'i tekrar kontrol ediyor, ayrıca
+  açıkça kapsam dışı bir ülke adı geçiyorsa (`DISALLOWED_HINTS` — ABD,
+  Kanada, Almanya, vb.) sonucu eliyor.
+- **Sınırlamalar:** Atom feed'deki entry'lerde yapılandırılmış ülke/kurum
+  alanı yok — her ikisi de metinden regex ile tahmin ediliyor
+  (`guess_country`, `guess_organisation`). Bu yüzden bu kaynaktan gelen her
+  eşleşme **mutlaka elle kontrol edilmeli** — diğer kaynaklara göre daha
+  gürültülü ama kapsama alanı çok daha geniş.
 
 ## Nasıl çalışır
 
@@ -79,10 +121,6 @@ python scripts/run_all.py
 
 
 
-Yukarıdakiler için pratik alternatif: [Google Alerts](https://www.google.com/alerts)
-üzerinden "sports analytics phd", "football analytics phd", kurum adı + "PhD"
-gibi terimlere abone olmak.
-
 Bazı kaynakların (euraxess, kuleuven vb.) taraması gevşek olduğu için alakasız
 sonuçlar (yanlış pozitif) raporlanabilir; bu bir ön-filtre, nihai karar insan
 gözüyle verilir.
@@ -103,12 +141,11 @@ bulundu/incelendi ama otomatik taramaya uygun değil. Nedenleri:
 | Universidade da Coruña (İspanya) | `udc.gal` | Doktora sayfasında ilan listesi bulunamadı |
 | University of Liège (Belçika) | `uliege.be` / `recherche.uliege.be` | "Job offers" linkleri hep genel tanıtım sayfasına çıkıyor, gerçek bir ilan listesi/tablosu bulunamadı — muhtemelen ayrı bir e-recruitment sistemi var ama URL'si tespit edilemedi |
 
-Bu sekizi için de pratik çözüm Google Alerts — yukarıdaki genel öneri burada
-da geçerli. INESC TEC ve QUB ileride tekrar bakılabilir: INESC TEC'te gerçek
-bir arama/filtre URL'si bulunursa, QUB'da 403'ün bot koruması mı basit bir
-engel mi olduğu netleşirse otomatik scraper eklenebilir. Liège için doğru
-ilan sayfası URL'si bulunursa kolayca scraper eklenebilir (Ghent'te benzer
-yapı statik çıktı).
+Bu sekizi için **artık tekrar araştırma yapılmıyor** — pratik çözüm zaten
+yukarıdaki Google Alerts akışı: o kurumlardan biri sport+PhD eşleşen bir
+ilan yayınlarsa, web-wide arama onu zaten yakalayabilir. Liste yalnızca
+"neden ayrı bir scraper yok" sorusuna geçmişte verilen cevabı kayıt altına
+almak için tutuluyor.
 
 ## Yeni kaynak ekleme
 
