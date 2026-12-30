@@ -23,16 +23,16 @@ Bu scraper'lar her biri **tek bir siteye** bakar; dolayısıyla kapsamları o
 sitenin kapsadığı kurum/ülkelerle sınırlı. Hiçbiri "genel, ülke ülke arama"
 yapmaz — bu sınırlamayı aşağıdaki Google Alerts akışı karşılıyor.
 
-| Kaynak                                         | Script                         | Yöntem                                    |
-| ---------------------------------------------- | ------------------------------ | ------------------------------------------ |
-| euraxess.ec.europa.eu                          | `scrape_euraxess.py`         | düz HTTP (statik HTML), ülke filtresiyle |
-| jobs.ac.uk (İngiltere — Exeter, Loughborough, Sheffield Hallam, Heriot-Watt, Cardiff Met, St Andrews, UCD Dublin dahil tüm ülke) | `scrape_jobsacuk.py` | düz HTTP (statik HTML) |
-| jobs.tue.nl (Eindhoven, Hollanda)              | `scrape_tue.py`              | Playwright (JS SPA)                        |
-| academictransfer.com (Hollanda, Tilburg dahil) | `scrape_academictransfer.py` | Playwright (JS SPA)                        |
-| kuleuven.be/personeel/jobsite (Belçika)       | `scrape_kuleuven.py`         | Playwright (JS SPA)                        |
-| dhm.euromov.eu (EuroMov, Montpellier, Fransa)  | `scrape_euromov.py`         | düz HTTP (statik HTML)                    |
-| werkenbij.rug.nl (Groningen, Hollanda)         | `scrape_rug.py`              | düz HTTP (statik HTML)                    |
-| ugent.be/en/work/scientific (Gent, Belçika)   | `scrape_ugent.py`            | düz HTTP (statik HTML), liste+detay sayfası |
+| Kaynak                                                                                                                               | Script                         | Yöntem                                       |
+| ------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------ | --------------------------------------------- |
+| euraxess.ec.europa.eu                                                                                                                | `scrape_euraxess.py`         | düz HTTP (statik HTML), ülke filtresiyle    |
+| jobs.ac.uk (İngiltere — Exeter, Loughborough, Sheffield Hallam, Heriot-Watt, Cardiff Met, St Andrews, UCD Dublin dahil tüm ülke) | `scrape_jobsacuk.py`         | düz HTTP (statik HTML)                       |
+| jobs.tue.nl (Eindhoven, Hollanda)                                                                                                    | `scrape_tue.py`              | Playwright (JS SPA)                           |
+| academictransfer.com (Hollanda, Tilburg dahil)                                                                                       | `scrape_academictransfer.py` | Playwright (JS SPA)                           |
+| kuleuven.be/personeel/jobsite (Belçika)                                                                                             | `scrape_kuleuven.py`         | Playwright (JS SPA)                           |
+| dhm.euromov.eu (EuroMov, Montpellier, Fransa)                                                                                        | `scrape_euromov.py`          | düz HTTP (statik HTML)                       |
+| werkenbij.rug.nl (Groningen, Hollanda)                                                                                               | `scrape_rug.py`              | düz HTTP (statik HTML)                       |
+| ugent.be/en/work/scientific (Gent, Belçika)                                                                                         | `scrape_ugent.py`            | düz HTTP (statik HTML), liste+detay sayfası |
 
 euraxess, jobs.ac.uk, euromov, rug ve ugent ilan verisini doğrudan HTML'de
 döndürüyor (düz `requests` yeterli). TU Eindhoven, KU Leuven ve
@@ -47,9 +47,9 @@ döndürdü) — bu yüzden ayrı bir scraper yazılmadı, jobs.ac.uk zaten kaps
 
 ### 2) Google Alerts akışı (1 aktif) — genel/ülke ülke arama
 
-| Kaynak                       | Script                       | Yöntem                                  |
-| ----------------------------- | ----------------------------- | ---------------------------------------- |
-| google.com/alerts (RSS feed) | `scrape_google_alerts.py`   | düz HTTP, Atom XML parse                |
+| Kaynak                       | Script                      | Yöntem                   |
+| ---------------------------- | --------------------------- | ------------------------- |
+| google.com/alerts (RSS feed) | `scrape_google_alerts.py` | düz HTTP, Atom XML parse |
 
 Kurum bazlı scraper'ların açığı: her biri tek bir siteyi kapsıyor, "bu
 ülkelerdeki tüm üniversiteler" diye aranabilecek merkezi bir kaynak yok.
@@ -64,8 +64,7 @@ atılmış oluyor.
   RSS feed** seç, kaydet, feed ikonunun linkini kopyala
   (`https://www.google.com/alerts/feeds/<id>/<feed-id>` formatında). Şu an
   4 alert tanımlı: `"sports analytics" PhD`, `"football analytics" PhD`,
-  `"sports data science" PhD OR doctorate OR doctoral`, `"performance
-  analysis" football PhD`. Feed URL'leri `scrape_google_alerts.py`'deki
+  `"sports data science" PhD OR doctorate OR doctoral`, `"performance analysis" football PhD`. Feed URL'leri `scrape_google_alerts.py`'deki
   `FEED_URLS` listesinde.
 - **Filtreleme:** Alert'in kendi eşleştirmesi gevşek olabileceği için script
   başlık+özette `PHD_TERMS` ve `SPORT_TERMS`'i tekrar kontrol ediyor, ayrıca
@@ -119,33 +118,9 @@ playwright install chromium   # Playwright tabanlı kaynaklar için gerekli
 python scripts/run_all.py
 ```
 
-
-
 Bazı kaynakların (euraxess, kuleuven vb.) taraması gevşek olduğu için alakasız
 sonuçlar (yanlış pozitif) raporlanabilir; bu bir ön-filtre, nihai karar insan
 gözüyle verilir.
-
-## Baktığımız ama scrape edemediğimiz siteler
-
-Daha önce araştırmayla bulduğumuz okullardan bazıları için ilan sayfası
-bulundu/incelendi ama otomatik taramaya uygun değil. Nedenleri:
-
-| Kurum | Sayfa | Sorun |
-|---|---|---|
-| Queen's University Belfast (İngiltere) | `qub.ac.uk/about/Jobs/` | Düz `requests` ile 403 dönüyor; Cloudflare/bot koruması mı yoksa sade UA engeli mi netleşmedi, aşmaya çalışılmadı |
-| Liverpool John Moores University (İngiltere) | `ljmu.ac.uk/.../find-a-phd` | Sayfa "Powered by FindAPhD" diyor — liste kendi sitesinde değil, findaphd.com'un gömülü widget'ı; o yüzden findaphd.com'u aşmadan bu kaynağı da scrape edemeyiz |
-| Université Rennes 2 / DIGISPORT (Fransa) | `digisport.univ-rennes2.fr` | TLS sertifika hatası (sertifika `univ-rennes.fr` için verilmiş, farklı domain) — doğru URL'yi bulmadan erişilemiyor |
-| INESC TEC (Porto, Portekiz) | `inesctec.pt/en/join-us/phd-students` | JS SPA, bot korumalı değil, Playwright ile render ediliyor; ama 137 sayfalık genel bir liste ve URL üzerinden anahtar kelimeyle filtrelenemiyor — her gün 137 sayfayı taramak pratik değil |
-| ISMAI / Universidade da Maia (Portekiz) | `umaia.pt` | Statik sayfa ama doktora ilanı akışı yok, sadece personel kadro ilanları ve araştırma bursu duyuruları var |
-| Universidad Rey Juan Carlos (İspanya) | `urjc.es` | Doktora programları sayfası var ama somut ilan listesi yok; araştırma personeli duyuruları ayrı, PDF bazlı |
-| Universidade da Coruña (İspanya) | `udc.gal` | Doktora sayfasında ilan listesi bulunamadı |
-| University of Liège (Belçika) | `uliege.be` / `recherche.uliege.be` | "Job offers" linkleri hep genel tanıtım sayfasına çıkıyor, gerçek bir ilan listesi/tablosu bulunamadı — muhtemelen ayrı bir e-recruitment sistemi var ama URL'si tespit edilemedi |
-
-Bu sekizi için **artık tekrar araştırma yapılmıyor** — pratik çözüm zaten
-yukarıdaki Google Alerts akışı: o kurumlardan biri sport+PhD eşleşen bir
-ilan yayınlarsa, web-wide arama onu zaten yakalayabilir. Liste yalnızca
-"neden ayrı bir scraper yok" sorusuna geçmişte verilen cevabı kayıt altına
-almak için tutuluyor.
 
 ## Yeni kaynak ekleme
 
