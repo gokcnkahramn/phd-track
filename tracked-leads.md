@@ -8,13 +8,13 @@ Newcastle (yeni bulunan, bonus aday) ve Manchester Met — Women's Football
 (finansman sadece UK öğrencilerine açık olduğu için uygun değil) listeden
 çıkarıldı. Takip edilen kesin liste bu 5 okul:
 
-| Okul | IELTS şartı | Son başvuru | Skor | Gerekçe |
-|---|---|---|---|---|
-| **Northumbria (Buckley)** | 6.5 genel (min 6.0) | 21 Ocak 2027 | **8/10** | En net metodolojik örtüşme (PosePress yorgunluk indeksi deneyimi); süreç orta ağırlıkta (1000 kelime araştırma önerisi). IELTS şartı rahatlıkla karşılanıyor. |
-| **Bath/SAMBa** | 6.5 genel (min 6.0) | Rolling | **7/10** | Heat-stress/risk-modelleme deneyimi güçlü örtüşüyor; zayıf halka hâlâ yazılı matematik örneği + en ağır belge yükü. IELTS şartı rahatlıkla karşılanıyor. |
-| **Bangor** | 6.5 genel (min 6.0) | 11 Ocak 2027 | **5/10** | Metodoloji (termoregülasyon) güçlü ama konu (menopoz/kadın sağlığı) popülasyon olarak uzak; belge yükü orta. IELTS şartı rahatlıkla karşılanıyor. |
-| **Leeds (YBDTP)** | 6.0 genel (min 5.5) | 6 Ocak 2027 | **4/10** | Biyomedikal/fizyoloji ağırlıklı proje, CS/ML profiliyle zayıf örtüşüyor; AMA başvuru süreci neredeyse bedavaya geliyor (belge yok, sadece form) — düşük maliyetle denenebilir. Uluslararası kontenjan da çok rekabetçi (yer başına 100+ başvuru) — gerçekçi beklenti düşük tutulmalı. IELTS şartı rahatlıkla karşılanıyor. |
-| **Manchester Met** | 7.0 genel, **R/W 7.0** | 2 Şubat 2027 | **2/10** | Nitel/örgütsel araştırma zaten zayıf örtüşüyordu. **IELTS genel şartı (7.0) artık karşılanıyor** (sonuç: 7.0 genel) ama Reading/Writing'de ayrı ayrı 7.0 isteniyor — hangi bandınızın 6.0 (minimumunuz) olduğu netleşmeden Reading/Writing 7.0 şartının karşılanıp karşılanmadığı kesinleşmiyor. Zayıf konu uyumu + bu belirsizlik nedeniyle hâlâ düşük öncelik. |
+| Okul                            | IELTS şartı                | Son başvuru  | Skor           | Gerekçe                                                                                                                                                                                                                                                                                                                                                                                                          |
+| ------------------------------- | ---------------------------- | ------------- | -------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Northumbria (Buckley)** | 6.5 genel (min 6.0)          | 21 Ocak 2027  | **8/10** | En net metodolojik örtüşme (PosePress yorgunluk indeksi deneyimi); süreç orta ağırlıkta (1000 kelime araştırma önerisi). IELTS şartı rahatlıkla karşılanıyor.                                                                                                                                                                                                                                    |
+| **Bath/SAMBa**            | 6.5 genel (min 6.0)          | Rolling       | **7/10** | Heat-stress/risk-modelleme deneyimi güçlü örtüşüyor; zayıf halka hâlâ yazılı matematik örneği + en ağır belge yükü. IELTS şartı rahatlıkla karşılanıyor.                                                                                                                                                                                                                                  |
+| **Bangor**                | 6.5 genel (min 6.0)          | 11 Ocak 2027  | **5/10** | Metodoloji (termoregülasyon) güçlü ama konu (menopoz/kadın sağlığı) popülasyon olarak uzak; belge yükü orta. IELTS şartı rahatlıkla karşılanıyor.                                                                                                                                                                                                                                               |
+| **Leeds (YBDTP)**         | 6.0 genel (min 5.5)          | 6 Ocak 2027   | **4/10** | Biyomedikal/fizyoloji ağırlıklı proje, CS/ML profiliyle zayıf örtüşüyor; AMA başvuru süreci neredeyse bedavaya geliyor (belge yok, sadece form) — düşük maliyetle denenebilir. Uluslararası kontenjan da çok rekabetçi (yer başına 100+ başvuru) — gerçekçi beklenti düşük tutulmalı. IELTS şartı rahatlıkla karşılanıyor.                                                      |
+| **Manchester Met**        | 7.0 genel, **R/W 7.0** | 2 Şubat 2027 | **2/10** | Nitel/örgütsel araştırma zaten zayıf örtüşüyordu. **IELTS genel şartı (7.0) artık karşılanıyor** (sonuç: 7.0 genel) ama Reading/Writing'de ayrı ayrı 7.0 isteniyor — hangi bandınızın 6.0 (minimumunuz) olduğu netleşmeden Reading/Writing 7.0 şartının karşılanıp karşılanmadığı kesinleşmiyor. Zayıf konu uyumu + bu belirsizlik nedeniyle hâlâ düşük öncelik. |
 
 **IELTS güncel durum:** Sonuç geldi — **7.0 genel, min 6.0 (bant bazında)**.
 Northumbria, Bath ve Bangor'un 6.5 genel/min 6.0 şartını, Leeds'in 6.0 genel/
@@ -27,7 +27,7 @@ kontrol edip MMU'ya (pgradmissions@mmu.ac.uk) netleştirmek gerekiyor.
 ## Başvuru takvimi (1–3 Ocak 2027)
 
 **1 Ocak (Perşembe) — en hafif başvuru**
-- [x] IELTS sonucu geldi: 7.0 genel, min 6.0 — Northumbria/Bath/Bangor/Leeds için fazlasıyla yeterli. Manchester Met'in Reading/Writing 7.0 şartı için hangi bandın 6.0 olduğunu kontrol et, gerekirse MMU'ya sor.
+
 - [ ] **Leeds EOI formunu doldur ve gönder** (öncelik bu — hem deadline'ı en yakın (6 Ocak) hem belge gerektirmiyor, 1-2 saatte bitebilir):
   - Araştırma deneyimi özeti (max 2500 karakter) — SkillCorner/PosePress, EGU, UNCW projelerini özetle.
   - 1. tercih: proje adı (Integrative mechanisms of fatigue dynamics and exercise intolerance), danışman (Dr A.P. Benson), üniversite (Leeds).
@@ -36,17 +36,20 @@ kontrol edip MMU'ya (pgradmissions@mmu.ac.uk) netleştirmek gerekiyor.
 - [ ] Northumbria'nın 1000 kelimelik araştırma önerisine taslak olarak başla (deadline uzak ama en çok yazı isteyen belge bu).
 
 **2 Ocak (Cuma) — en ağır belge: Bath + Bangor belgeleri**
+
 - [ ] **Bath/SAMBa:** 2 sayfalık CV'yi güncelle, ~500 kelimelik niyet mektubunu yaz, yazılı matematik örneğine başla (en çok zaman alacak kısım — bugün bitmeyebilir, 3 Ocak'a taşınabilir).
 - [ ] **Bangor:** Transkript + pasaport kopyasını hazırla, akademik referans mektubu için kişiye (danışmanın) resmi talepte bulun, kısa bir cover note yaz.
 - [ ] Northumbria araştırma önerisini bitir.
 
 **3 Ocak (Cumartesi) — gönderimler**
+
 - [ ] **Bath/SAMBa'yı gönder** (matematik örneği bitmemişse bugün bitir, Doctoral College portalından yükle).
 - [ ] **Bangor'u gönder** (referans mektubu gelmemişse "pending" olarak not düşüp portalın izin verdiği şekilde ilerle, ya da üniversitenin referansla direkt iletişime geçmesine izin ver — Bangor'un kendi kuralı bu).
 - [ ] Manchester Met'in Reading/Writing 7.0 IELTS şartını karşıladığından emin olduktan sonra (veya MMU'dan onay aldıktan sonra) **Manchester Met'i gönder**: Doctoral Project Applicant Form'u doldur, CV + cover letter'ı hazır belgelerden uyarlayıp pgradmissions@mmu.ac.uk'a gönder.
 - [ ] Northumbria'yı bu noktada bitirmiş olman gerekmiyor — 21 Ocak'a kadar vaktin var, 3 Ocak sonrası tamamla.
 
 **3 Ocak sonrası (tampon, 4–21 Ocak)**
+
 - [ ] Northumbria'yı bitir ve gönder.
 - [ ] Leeds'ten mülakat daveti gelirse (Şubat 2027), o zaman gerçek referans mektuplarını ve muhtemelen CV/transkript iste.
 - [ ] Bangor/Bath'tan eksik referans varsa takip et.
