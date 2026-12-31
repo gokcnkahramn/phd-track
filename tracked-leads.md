@@ -2,28 +2,6 @@
 
 Otomatik tarama dışında, manuel bulunan ve değerlendirilen fırsatlar.
 
-## Nihai 5 okul — uyum skorları (10 üzerinden)
-
-Newcastle (yeni bulunan, bonus aday) ve Manchester Met — Women's Football
-(finansman sadece UK öğrencilerine açık olduğu için uygun değil) listeden
-çıkarıldı. Takip edilen kesin liste bu 5 okul:
-
-| Okul                            | IELTS şartı                | Son başvuru  | Skor           | Gerekçe                                                                                                                                                                                                                                                                                                                                                                                                          |
-| ------------------------------- | ---------------------------- | ------------- | -------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Northumbria (Buckley)** | 6.5 genel (min 6.0)          | 21 Ocak 2027  | **8/10** | En net metodolojik örtüşme (PosePress yorgunluk indeksi deneyimi); süreç orta ağırlıkta (1000 kelime araştırma önerisi). IELTS şartı rahatlıkla karşılanıyor.                                                                                                                                                                                                                                    |
-| **Bath/SAMBa**            | 6.5 genel (min 6.0)          | Rolling       | **7/10** | Heat-stress/risk-modelleme deneyimi güçlü örtüşüyor; zayıf halka hâlâ yazılı matematik örneği + en ağır belge yükü. IELTS şartı rahatlıkla karşılanıyor.                                                                                                                                                                                                                                  |
-| **Bangor**                | 6.5 genel (min 6.0)          | 11 Ocak 2027  | **5/10** | Metodoloji (termoregülasyon) güçlü ama konu (menopoz/kadın sağlığı) popülasyon olarak uzak; belge yükü orta. IELTS şartı rahatlıkla karşılanıyor.                                                                                                                                                                                                                                               |
-| **Leeds (YBDTP)**         | 6.0 genel (min 5.5)          | 6 Ocak 2027   | **4/10** | Biyomedikal/fizyoloji ağırlıklı proje, CS/ML profiliyle zayıf örtüşüyor; AMA başvuru süreci neredeyse bedavaya geliyor (belge yok, sadece form) — düşük maliyetle denenebilir. Uluslararası kontenjan da çok rekabetçi (yer başına 100+ başvuru) — gerçekçi beklenti düşük tutulmalı. IELTS şartı rahatlıkla karşılanıyor.                                                      |
-| **Manchester Met**        | 7.0 genel, **R/W 7.0** | 2 Şubat 2027 | **2/10** | Nitel/örgütsel araştırma zaten zayıf örtüşüyordu. **IELTS genel şartı (7.0) artık karşılanıyor** (sonuç: 7.0 genel) ama Reading/Writing'de ayrı ayrı 7.0 isteniyor — hangi bandınızın 6.0 (minimumunuz) olduğu netleşmeden Reading/Writing 7.0 şartının karşılanıp karşılanmadığı kesinleşmiyor. Zayıf konu uyumu + bu belirsizlik nedeniyle hâlâ düşük öncelik. |
-
-**IELTS güncel durum:** Sonuç geldi — **7.0 genel, min 6.0 (bant bazında)**.
-Northumbria, Bath ve Bangor'un 6.5 genel/min 6.0 şartını, Leeds'in 6.0 genel/
-min 5.5 şartını rahatlıkla karşılıyorsunuz — bu 4 okul için IELTS artık risk
-değil. Tek açık soru Manchester Met: genel 7.0 şartını karşılıyorsunuz ama
-Reading/Writing'de ayrı ayrı 7.0 isteniyor; 6.0 aldığınız bant Reading veya
-Writing ise bu şart karşılanmıyor olabilir — hangi beceride 6.0 aldığınızı
-kontrol edip MMU'ya (pgradmissions@mmu.ac.uk) netleştirmek gerekiyor.
-
 ## Başvuru takvimi (1–3 Ocak 2027)
 
 **1 Ocak (Perşembe) — en hafif başvuru**
